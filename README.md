@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/gotbbt14brittanygates-ml-papers-of-the-week-badge.png)](https://mseep.ai/app/gotbbt14brittanygates-ml-papers-of-the-week)
+
 # ML Papers of The Week
 
 [Subscribe to our newsletter](https://nlpnews.substack.com/) to get a weekly list of top ML papers in your inbox.
